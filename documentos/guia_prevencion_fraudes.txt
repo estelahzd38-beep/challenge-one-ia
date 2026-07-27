@@ -1,0 +1,48 @@
+GUÍA DE PREVENCIÓN DE FRAUDES
+
+1. ¿Qué es el fraude?
+
+El fraude es una actividad engañosa realizada con el objetivo de obtener un beneficio económico o acceder a información privada de manera ilegal. Puede afectar a personas, empresas e instituciones financieras.
+
+2. Tipos comunes de fraude
+
+Fraude electrónico:
+Consiste en utilizar medios digitales para engañar a las personas y obtener información sensible.
+
+Phishing:
+Es un tipo de fraude donde los atacantes envían mensajes falsos por correo electrónico, mensajes de texto o redes sociales para obtener contraseñas, datos bancarios o información personal.
+
+Robo de identidad:
+Ocurre cuando una persona utiliza información personal de otra persona sin autorización para realizar actividades fraudulentas.
+
+Fraude en transacciones:
+Son operaciones financieras sospechosas realizadas con tarjetas, cuentas bancarias o plataformas digitales.
+
+3. Señales de alerta
+
+Algunas señales que pueden indicar un intento de fraude son:
+
+- Solicitudes inesperadas de contraseñas o información bancaria.
+- Correos o mensajes con enlaces sospechosos.
+- Actividades inusuales en una cuenta.
+- Compras o transferencias desconocidas.
+- Solicitudes urgentes para tomar una decisión.
+
+4. Recomendaciones de seguridad
+
+Para reducir el riesgo de fraude se recomienda:
+
+- Utilizar contraseñas seguras.
+- Activar la autenticación multifactor.
+- No compartir información confidencial.
+- Verificar enlaces antes de abrirlos.
+- Reportar actividades sospechosas.
+
+5. ¿Qué hacer ante un posible fraude?
+
+Si se detecta una actividad sospechosa:
+
+- Cambiar las contraseñas comprometidas.
+- Contactar al proveedor del servicio financiero.
+- Revisar movimientos recientes.
+- Reportar el incidente al área de seguridad correspondiente.
